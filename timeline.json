@@ -1,5 +1,5 @@
 {
-  "calls": 2,
+  "calls": 3,
   "checked_week": "2026-W52",
   "cursor": [
     "rs_32aaa5b3585a831c29af2fb79725c5c714200333|reset_completed|global|",
@@ -13,7 +13,7 @@
     "rs_0627dcaf120159706734eaa304d07063ac3bb944|reset_scheduled|global|12/27 08:00前"
   ],
   "day": "2026-12-26",
-  "ready": false,
+  "ready": true,
   "timeline": [
     {
       "announced": "2026-12-26T06:49:48+08:00",
