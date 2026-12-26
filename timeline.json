@@ -62,14 +62,6 @@
       "post": "2117035794678546764",
       "timing": "",
       "type": "banked"
-    },
-    {
-      "announced": "2026-11-01T08:43:20+08:00",
-      "key": "rs_539c6ac5bf76ac2d9b12c9c8335729cf75833e6f|reset_completed|banked|",
-      "kind": "reset_completed",
-      "post": "2116692529970311254",
-      "timing": "",
-      "type": "banked"
     }
   ]
 }
