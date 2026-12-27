@@ -55,6 +55,14 @@
       "post": "2125853628250599730",
       "timing": "",
       "type": "banked"
+    },
+    {
+      "announced": "2026-11-02T07:27:20+08:00",
+      "key": "rs_730972ec640ed7afd384d7579be73657a60b13e9|reset_completed|banked|",
+      "kind": "reset_completed",
+      "post": "2117035794678546764",
+      "timing": "",
+      "type": "banked"
     }
   ]
 }
