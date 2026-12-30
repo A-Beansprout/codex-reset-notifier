@@ -19,14 +19,6 @@
   "ready": true,
   "timeline": [
     {
-      "announced": "2026-12-29T08:58:05+08:00",
-      "key": "rs_c050933a03a8e9f97c5a00ac51cc0b713fd4c2b9|reset_scheduled|global|12/29 16:00–12/30 16:00",
-      "kind": "reset_scheduled",
-      "post": "2137714741552595054",
-      "timing": "12/29 16:00–12/30 16:00",
-      "type": "global"
-    },
-    {
       "announced": "2026-12-28T08:04:56+08:00",
       "key": "rs_e741d87e845925ef6d6d4f84d0c4db618229b805|reset_completed|global|",
       "kind": "reset_completed",
