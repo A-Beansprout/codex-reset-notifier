@@ -14,17 +14,18 @@
     "rs_83a3a4bc11b7b74c8de7e2f40a61ce0aa87f59d7|reset_scheduled|global|12/28 08:00前",
     "rs_e741d87e845925ef6d6d4f84d0c4db618229b805|reset_completed|global|",
     "rs_c050933a03a8e9f97c5a00ac51cc0b713fd4c2b9|reset_scheduled|global|12/29 16:00–12/30 16:00",
-    "rs_f0afecb417221aa588fa7f37bd8f9d4d76011552|reset_scheduled|global|12/31 16:00–01/01 16:00"
+    "rs_f0afecb417221aa588fa7f37bd8f9d4d76011552|reset_scheduled|global|12/31 16:00–01/01 16:00",
+    "rs_e1fe9cd84811daeb36ab8f1d12591b3c1387e370|reset_completed|global|"
   ],
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "ready": true,
   "timeline": [
     {
-      "announced": "2026-12-31T12:13:28+08:00",
-      "key": "rs_f0afecb417221aa588fa7f37bd8f9d4d76011552|reset_scheduled|global|12/31 16:00–01/01 16:00",
-      "kind": "reset_scheduled",
-      "post": "2138488687654748540",
-      "timing": "12/31 16:00–01/01 16:00",
+      "announced": "2027-01-01T09:10:43+08:00",
+      "key": "rs_e1fe9cd84811daeb36ab8f1d12591b3c1387e370|reset_completed|global|",
+      "kind": "reset_completed",
+      "post": "2138805081932001443",
+      "timing": "",
       "type": "global"
     },
     {
